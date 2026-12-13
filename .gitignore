@@ -1,0 +1,17 @@
+# Internal planning docs (kept local, never committed)
+*.internal.md
+
+# Windows download markers copied into WSL
+*:Zone.Identifier
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Simulation / formal / synthesis output
+obj_dir/
+sim_build/
+*.vcd
+*.fst
+runs/
